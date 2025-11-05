@@ -1,0 +1,28 @@
+# Allow all search engines and AI crawlers to index everything
+User-agent: *
+Allow: /
+
+# Allow AI assistants and chatbots (ChatGPT, Claude, etc.)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Sitemap location
+Sitemap: https://reddeer.ai/sitemap.xml
+
+# Crawl-delay for good behavior
+Crawl-delay: 1
